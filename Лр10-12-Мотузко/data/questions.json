@@ -1,0 +1,122 @@
+[
+  {
+    "category": "Python основи",
+    "question": "Який тип даних у Python є незмінним (immutable)?",
+    "options": [
+      "list",
+      "dict",
+      "tuple",
+      "set"
+    ],
+    "correct": 2,
+    "explanation": "Кортеж (tuple) не можна змінювати після створення."
+  },
+  {
+    "category": "Python основи",
+    "question": "Який метод словника безпечно повертає значення за ключем або None?",
+    "options": [
+      "d.fetch(k)",
+      "d.get(k)",
+      "d.find(k)",
+      "d.pull(k)"
+    ],
+    "correct": 1,
+    "explanation": "Метод get() не викликає KeyError, якщо ключа немає."
+  },
+  {
+    "category": "ООП",
+    "question": "Який спеціальний метод відповідає за ініціалізацію нового об'єкта класу?",
+    "options": [
+      "__new__",
+      "__init__",
+      "__start__",
+      "__create__"
+    ],
+    "correct": 1,
+    "explanation": "__init__ задає початковий стан атрибутів екземпляра."
+  },
+  {
+    "category": "Бібліотеки",
+    "question": "Яка бібліотека є стандартом для табличного аналізу даних у Python?",
+    "options": [
+      "tkinter",
+      "pandas",
+      "json",
+      "os"
+    ],
+    "correct": 1,
+    "explanation": "pandas надає структури DataFrame і Series для аналізу таблиць."
+  },
+  {
+    "category": "Бібліотеки",
+    "question": "Який віджет tkinter найкраще підходить для відображення одного варіанта з кількох?",
+    "options": [
+      "Checkbutton",
+      "Radiobutton",
+      "Scale",
+      "Canvas"
+    ],
+    "correct": 1,
+    "explanation": "Radiobutton дозволяє обрати рівно один варіант у групі."
+  },
+  {
+    "category": "Файли та виключення",
+    "question": "Який блок у конструкції try/except виконується завжди, незалежно від помилки?",
+    "options": [
+      "else",
+      "catch",
+      "finally",
+      "always"
+    ],
+    "correct": 2,
+    "explanation": "Блок finally виконується за будь-яких умов (наприклад, для закриття ресурсів)."
+  },
+  {
+    "category": "Візуалізація",
+    "question": "Яка функція matplotlib.pyplot будує стовпчасту діаграму?",
+    "options": [
+      "plt.plot()",
+      "plt.bar()",
+      "plt.hist()",
+      "plt.scatter()"
+    ],
+    "correct": 1,
+    "explanation": "plt.bar() створює вертикальну стовпчасту діаграму."
+  },
+  {
+    "category": "Файли та виключення",
+    "question": "Яке виключення виникає при спробі відкрити неіснуючий файл?",
+    "options": [
+      "ValueError",
+      "KeyError",
+      "FileNotFoundError",
+      "TypeError"
+    ],
+    "correct": 2,
+    "explanation": "FileNotFoundError сигналізує, що вказаний шлях не існує."
+  },
+  {
+    "category": "ООП",
+    "question": "Як у Python умовно позначають захищений (protected) атрибут класу?",
+    "options": [
+      "private x",
+      "_x",
+      "$x",
+      "#x"
+    ],
+    "correct": 1,
+    "explanation": "Одне підкреслення _x сигналізує про внутрішнє призначення атрибута."
+  },
+  {
+    "category": "Бібліотеки",
+    "question": "Який модуль стандартної бібліотеки працює з форматом JSON?",
+    "options": [
+      "csv",
+      "json",
+      "pickle",
+      "xml"
+    ],
+    "correct": 1,
+    "explanation": "Модуль json містить функції load/dump для серіалізації та парсингу JSON."
+  }
+]

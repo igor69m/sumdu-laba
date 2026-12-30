@@ -1,0 +1,9 @@
+{
+  "app_title": "Тестування знань з Python — Варіант 11",
+  "pass_threshold_pct": 60.0,
+  "questions_file": "data/questions.json",
+  "results_csv": "output/results_history.csv",
+  "results_json": "output/results_history.json",
+  "report_html": "output/quiz_report.html",
+  "chart_dir": "output"
+}

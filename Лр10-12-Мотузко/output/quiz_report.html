@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Звіт тестування — Мотузко Ігор</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 28px; color: #1e293b; }
+  h1 { color: #0f172a; }
+  .kpi { display: flex; gap: 16px; margin: 16px 0; }
+  .card { background: #f1f5f9; padding: 12px 18px; border-radius: 8px; }
+  .tbl { border-collapse: collapse; width: 100%; margin-top: 12px; }
+  .tbl th, .tbl td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; }
+  .tbl th { background: #1e293b; color: white; }
+</style>
+</head>
+<body>
+  <h1>Підсумковий звіт тестування знань</h1>
+  <p><b>Студент:</b> Мотузко Ігор | <b>Дата:</b> 2026-12-26 16:28:16</p>
+  <div class="kpi">
+    <div class="card"><b>Правильних відповідей:</b> 10 / 10</div>
+    <div class="card"><b>Результат:</b> 100.0%</div>
+    <div class="card"><b>Статус:</b> Складено</div>
+  </div>
+  <h2>Графічна аналітика</h2>
+  <img src="category_scores.png" width="520" alt="Category chart">
+  <img src="overall_pie.png" width="380" alt="Overall chart">
+  <h2>Історія спроб (з CSV)</h2>
+  <table class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>timestamp</th>
+      <th>student_name</th>
+      <th>total_questions</th>
+      <th>correct_answers</th>
+      <th>score_pct</th>
+      <th>passed</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-26 16:28:16</td>
+      <td>Мотузко Ігор</td>
+      <td>10</td>
+      <td>10</td>
+      <td>100.0</td>
+      <td>Так</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
